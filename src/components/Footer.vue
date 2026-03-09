@@ -1,14 +1,15 @@
-<script>
+<script setup>
+import { RouterLink } from 'vue-router'
 </script>
 
 <template>
     <footer class="sticky">
         <nav>
             <ul>
-                <li><BButton variant="light" :to="{ path: '/'}">Home</BButton></li>
-                <li><BButton variant="light" :to="{ path: '/newsletters'}">Newsletters</BButton></li>
-                <li><BButton variant="light" :to="{ path: '/programs'}">Programs</BButton></li>
-                <li><BButton variant="light" :to="{ path: '/more'}">More</BButton></li>
+                <li><RouterLink to="/" custom v-slot="{ navigate }"><BButton variant="light" @click="navigate">Home</BButton></RouterLink></li>
+                <li><RouterLink to="/newsletters" custom v-slot="{ navigate }"><BButton variant="light" @click="navigate">Newsletters</BButton></RouterLink></li>
+                <li><RouterLink to="/programs" custom v-slot="{ navigate }"><BButton variant="light" @click="navigate">Programs</BButton></RouterLink></li>
+                <li><RouterLink to="/more" custom v-slot="{ navigate }"><BButton variant="light" @click="navigate">More</BButton></RouterLink></li>
             </ul>
         </nav>
     </footer>

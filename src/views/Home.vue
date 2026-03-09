@@ -1,7 +1,7 @@
 <script setup>
 import { RouterLink } from 'vue-router'
 import { ref } from 'vue'
-import Header from '@/components/Header.vue'
+import PageHeader from '@/components/PageHeader.vue'
 import Footer from '@/components/Footer.vue'
 import WorksCard from '@/components/WorksCard.vue';
 
@@ -9,9 +9,9 @@ const currentNewsletter = ref('Winter2024');
 </script>
 
 <template>
-    <Header />
+    <PageHeader />
     <main>
-        <BCard :img-src ="`${baseDir}images/${fixtures[currentNewsletter].img}`" img-start img-height="400px":title= "`${fixtures[currentNewsletter].name}`" style="padding: 2vw;">
+        <BCard :img-src ="`${baseDir}images/${fixtures[currentNewsletter].img}`" img-start img-height="300px":title= "`${fixtures[currentNewsletter].name}`" style="padding: 2vw; display: flex; flex-direction: row;">
     <p>{{ fixtures[currentNewsletter].blurb }}</p>
             <!-- Text from https://prisonerexpress.org/wp-content/uploads/2024/04/Winter-24-PE-News-LC-edits-final-draft-1.pdf -->
             <BButton v-b-modal.modal-tall> View More </BButton>

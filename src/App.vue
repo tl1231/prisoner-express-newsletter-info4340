@@ -1,16 +1,11 @@
 <script setup>
-import { BOrchestrator } from 'bootstrap-vue-next'
-import { RouterView } from 'vue-router'
+import { RouterLink, RouterView } from 'vue-router';
 </script>
 
 <template>
-  <BOrchestrator />
+
   <RouterView />
-  <!-- <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p> -->
+
 </template>
 
 <style scoped>
@@ -44,4 +39,27 @@ import { RouterView } from 'vue-router'
     border: 0;
   }
   
+  @media (min-width: 1024px) {
+    header {
+      display: flex;
+      place-items: center;
+      padding-right: calc(var(--section-gap) / 2);
+    }
+
+    header .wrapper {
+      display: flex;
+      place-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    nav {
+      text-align: left;
+      margin-left: -1rem;
+      font-size: 1rem;
+
+      padding: 1rem 0;
+      margin-top: 1rem;
+    }
+  }
+
 </style>
